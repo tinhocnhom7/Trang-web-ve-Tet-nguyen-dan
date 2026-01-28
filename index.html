@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>TẾT NGUYÊN ĐÁN – NÉT ĐẸP TRUYỀN THỐNG CỦA DÂN TỘC VIỆT NAM</title>
+    <link rel="stylesheet" href="style.css">
+<style >
+    body {
+    /* Font nội dung: khoảng 20px, chữ thường */
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: #333333; /* Xám đậm */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    
+    /* Màu nền: Chuyển màu từ kem nhạt sang cam nhạt */
+    background: linear-gradient(180deg, #FFF9F0 0%, #FFF3E0 100%);
+    background-attachment: fixed;
+}
+
+/* --- 2. ĐỊNH VỊ CÁC PHẦN TỬ CHÍNH (ID Selector) --- */
+#main-header {
+    background-color: #D32F2F; /* Đỏ đậm */
+    color: #FFFFFF; /* Chữ trắng */
+    text-align: center;
+    padding: 40px 20px;
+    position: relative; /* Xác định vị trí hiển thị */
+    font-style: italic;
+}
+
+#main-content {
+    max-width: 100%;
+    margin: 30px auto; /* Căn giữa trang */
+    padding: 0 15px;
+}
+
+#main-footer {
+    background-color: #FFB6C1; /* Màu hồng nhạt (Light Pink) */
+    color: #4B0082;            /* Màu tím đậm (Indigo/Purple) để chữ rõ nét */
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+    
+    /* Thêm viền phía trên để tách biệt với phần nội dung */
+    border-top: 5px solid #FBC02D; 
+}
+
+/* Đảm bảo các danh sách và chữ trong footer cũng hiển thị màu tím */
+#main-footer ul, 
+#main-footer li, 
+#main-footer p,
+#main-footer h3 {
+    color: #4B0082; 
+}
+
+/* --- 3. TIÊU ĐỀ (H1, H2) --- */
+/* Sử dụng Class cho các tiêu đề nội dung */
+.section-title {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 32px; /* Cỡ chữ trong khoảng 28-36px */
+    color: #D32F2F;
+    margin-bottom: 20px;
+    /* Viền trái trang trí màu vàng cam */
+    border-left: 8px solid #FBC02D;
+    padding-left: 15px;
+}
+
+h1 {
+    font-size: 36px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* --- 4. CÁC KHỐI NỘI DUNG (Bài viết, Ảnh, Nhạc, Bình luận) --- */
+section {
+    background-color: #FFFFFF;
+    margin-bottom: 30px; /* Khoảng cách giữa các thẻ 15-30px */
+    padding: 25px;
+    
+    /* Bo góc và viền */
+    border-radius: 10px; 
+    border: 1px solid #FFE0B2;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Khối nội dung riêng cho phần Chúc Tết */
+.loi-chuc-tet {
+    background-color: #FFF3E0; /* Màu phụ: Cam nhạt */
+    border: 2px dashed #FBC02D;
+    padding: 20px;
+}
+
+/* Định dạng hình ảnh */
+img {
+    border-radius: 10px; /* Bo góc ảnh */
+    border: 3px solid #FBC02D; /* Viền vàng cam */
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+/* Góc âm nhạc & Bình luận */
+audio, form {
+    max-width: 100%;
+    margin-top: 15px;
+}
+
+input, textarea, select {
+    max-width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #D32F2F;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+/* --- 5. DANH SÁCH & LIÊN KẾT --- */
+ul {
+    padding-left: 40px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    list-style-type: square; /* Gạch đầu dòng */
+}
+
+/* --- 6. HIỆU ỨNG (HOVER) --- */
+/* Đổi màu nhẹ khi rê chuột vào khối nội dung */
+section:hover {
+    background-color: #FFFCF7;
+    transition: background-color 0.3s ease;
+}
+
+button {
+    background-color: #D32F2F;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #FBC02D; /* Đổi sang màu vàng cam khi hover */
+    color: #333;
+    transition: 0.3s;
+}
+
+/* Định dạng link (nếu có) */
+a {
+    color: #D32F2F;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #FBC02D;
+}
+#main-content {
+    max-width: 100%;
+    margin: 30px auto;
+    padding: 20px;
+    border: 6px double #FBC02D; /* Khung viền kép toàn trang */
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+}
+
+section {
+    background-color: #FFFFFF;
+    margin-bottom: 30px;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #FFE0B2; /* Viền các bài viết */
+    box-shadow: 5px 5px 15px rgba(211, 47, 47, 0.1);
+}
+
+.loi-chuc-tet {
+    background-color: #FFF3E0;
+    /* Khung viền nét đứt (Dashed) tạo vẻ thủ công, thiệp mời */
+    border: 3px dashed #D32F2F; 
+    padding: 20px;
+    position: relative;
+}
+
+img {
+    border: 8px solid #FFFFFF; 
+    outline: 2px solid #FBC02D;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+/* ===== THANH ĐIỀU HƯỚNG ===== */
+
+#navbar {
+    background-color: #D32F2F;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 10px;
+}
+
+#navbar li {
+    margin: 5px 15px;
+}
+
+#navbar a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+#navbar a:hover {
+    background-color: #FBC02D;
+    color: #333;
+    transition: 0.3s;
+}
+</style>
+
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header id="main-header">
+    <h1>TẾT NGUYÊN ĐÁN – NÉT ĐẸP TRUYỀN THỐNG CỦA DÂN TỘC VIỆT NAM</h1>
+</header>
+<nav id="navbar">
+    <ul>
+        <li><a href="#trangchu">Trang chủ</a></li>
+        <li><a href="#nhac">Nhạc Tết</a></li>
+        <li><a href="#khongkhi">Không khí</a></li>
+        <li><a href="#loichuc">Lời chúc</a></li>
+        <li><a href="#phongtuc">Phong tục</a></li>
+        <li><a href="#amthuc">Ẩm thực</a></li>
+        <li><a href="#binhluan">Bình luận</a></li>
+    </ul>
+</nav>
+<div id="main-content">
+    <section id="trangchu" class="trang-chu">
+        <h2 class="section-title">🌸 TẾT NGUYÊN ĐÁN VIỆT NAM 🌸</h2>
+
+        <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/lich_nghi_tet_nguyen_dan_2026_e1c1354cf5.png"
+     alt="Tết Nguyên Đán Việt Nam"
+     style="max-width: 100%; height: 100%;">
+
+        <p>
+            Tết Nguyên Đán là dịp lễ truyền thống quan trọng nhất của dân tộc Việt Nam,
+            đánh dấu thời khắc giao hòa giữa đất trời và lòng người.
+        </p>
+
+        <p>
+            Đây là khoảng thời gian mỗi gia đình sum họp, tưởng nhớ tổ tiên,
+            trao nhau những lời chúc tốt đẹp và cùng đón một năm mới an lành,
+            hạnh phúc.
+        </p>
+    </section>
+</div>
+<hr>
+<hr>
+
+<!-- ================= NHẠC NỀN ================= -->
+<div id="main-content"> 
+    <section id="nhac"> 
+    <h2 class="section-title">🎵 Nhạc nền ngày Tết</h2>
+    <p>Âm nhạc ngày Tết góp phần tạo không khí vui tươi, rộn ràng và ấm áp.</p>
+    <p>Giới thiệu không khí Tết Nguyên Đán Việt Nam, thể hiện ý nghĩa văn hóa của Tết, không khí chuẩn bị Tết, phong tục truyền thống, hương sắc mùa xuân và giá trị đoàn viên</p>
+
+   <audio controls>
+  <source src="https://tiengdong.com/wp-content/uploads/Am-thanh-tet-www_tiengdong_com.mp3" type="audio/mpeg">
+  Trình duyệt không hỗ trợ phát nhạc.
+</audio>
+</section>
+
+</div>
+<hr>
+
+<!-- ================= KHÔNG KHÍ TẾT ================= -->
+<div id="main-content"> 
+    <section id="khongkhi"> 
+    <h2 class="section-title">Không khí Tết Nguyên Đán Việt Nam</h2>
+    <img src="https://img.baoninhbinh.org.vn/DATA/ARTICLES/2022/2/2/tai-hien-hinh-anh-tet-xua-luu-giu-nhung-gia-tri-truyen-thong-8a8fc.jpg" max-width="100%">
+    <p>
+        Tết Nguyên Đán là dịp lễ truyền thống quan trọng nhất trong năm của người Việt Nam.
+        Khi Tết đến, khắp phố phường, làng quê đều ngập tràn sắc xuân với hoa mai, hoa đào,
+        câu đối đỏ và không khí nhộn nhịp.
+    </p>
+    <p>
+        Dù ở thành thị hay nông thôn, Tết luôn mang đến cảm giác ấm áp, thiêng liêng và
+        là dịp để mỗi người con xa quê trở về sum họp cùng gia đình.
+    </p>
+</section>
+</div>
+<hr>
+
+<!-- ================= LỜI CHÚC TẾT ================= -->
+<div id="main-content"> 
+    <section id="loichuc">
+    <h2 class="section-title">Lời chúc Tết ý nghĩa đầu xuân</h2>
+    <img src="https://files-vnportal.camau.dcs.vn/tinhuy/2681/Banner/mung-tuoi-tet-1704267526.jpg">
+    <p>
+        Lời chúc Tết là nét đẹp văn hóa truyền thống của người Việt.
+        Mỗi lời chúc mang theo sự quan tâm, yêu thương và mong ước về
+        một năm mới an lành, hạnh phúc.
+    </p>
+    <ul>
+        <li>Chúc năm mới an khang – thịnh vượng</li>
+        <li>Chúc sức khỏe dồi dào, vạn sự như ý</li>
+        <li>Chúc gia đình hạnh phúc, sum vầy</li>
+    </ul>
+</section>
+</div>
+<hr>
+
+<!-- ================= Ý NGHĨA TẾT ================= -->
+<div id="main-content"> 
+    <section id="ynghia">
+    <h2 class="section-title">Tết – Khoảnh khắc thiêng liêng của dân tộc</h2>
+    <img src="https://img.baoninhbinh.org.vn/DATA/ARTICLES/2022/2/2/tai-hien-hinh-anh-tet-xua-luu-giu-nhung-gia-tri-truyen-thong-b3635.jpg" max-width="100%">
+    <p>
+        Tết không chỉ là thời khắc chuyển giao năm cũ – năm mới mà còn
+        là dịp để con cháu tưởng nhớ tổ tiên, bày tỏ lòng biết ơn với
+        cội nguồn.
+    </p>
+    <p>
+        Trong tâm thức người Việt, Tết là sự khởi đầu mới, là hy vọng,
+        là thời điểm mọi người gác lại bộn bề cuộc sống để trở về bên gia đình.
+    </p>
+   <h2>Ý nghĩa và lịch sử của Tết Nguyên Đán</h2>
+    <p>
+        Tết Nguyên Đán là ngày lễ truyền thống quan trọng nhất của dân tộc Việt Nam,
+        đánh dấu sự khởi đầu của năm mới theo âm lịch. Tết mang ý nghĩa của sự đổi mới,
+        thể hiện ước mong về một năm bình an, may mắn và thuận lợi. Đây cũng là dịp để
+        các gia đình sum họp, con cháu thể hiện lòng hiếu kính và tưởng nhớ tổ tiên,
+        qua đó phản ánh đạo lý “uống nước nhớ nguồn”. Về lịch sử, Tết Nguyên Đán có nguồn
+        gốc từ nền văn minh nông nghiệp lúa nước, gắn liền với chu kỳ sản xuất của người
+        Việt cổ. Sau mỗi năm lao động, người dân tổ chức Tết để nghỉ ngơi, cảm tạ trời đất
+        và cầu mong mùa màng bội thu. Trải qua các triều đại, Tết trở thành lễ nghi quan
+        trọng, được gìn giữ đến ngày nay như một nét đẹp văn hóa đặc trưng của dân tộc Việt Nam.
+    </p>
+</section>
+</div>
+<hr>
+
+<!-- ================= PHONG TỤC ================= -->
+<div id="main-content"> 
+    <section id="phongtuc">
+    <h2 class="section-title">Phong tục truyền thống ngày Tết</h2>
+    <img src="https://img.baoninhbinh.org.vn/DATA/ARTICLES/2022/2/2/tai-hien-hinh-anh-tet-xua-luu-giu-nhung-gia-tri-truyen-thong-41801.jpg" max-width="100%">
+    <p>
+        Tết Nguyên Đán gắn liền với nhiều phong tục mang ý nghĩa tâm linh
+        và nhân văn sâu sắc.
+    </p>
+    <ul>
+        <li>Gói bánh chưng, bánh tét</li>
+        <li>Cúng ông Công – ông Táo</li>
+        <li>Xông đất đầu năm</li>
+        <li>Đi chùa, hái lộc cầu may</li>
+    </ul>
+
+ <p>
+        Các phong tục trong Tết Nguyên Đán như gói bánh chưng, bánh tét; cúng ông Công – ông Táo;
+        xông đất đầu năm; đi chùa, hái lộc cầu may đều mang ý nghĩa tâm linh và nhân văn sâu sắc.
+        Những phong tục này thể hiện lòng biết ơn tổ tiên, niềm tin vào sự che chở của thần linh,
+        ước mong một năm mới may mắn, bình an và góp phần gìn giữ bản sắc văn hóa truyền thống
+        của dân tộc Việt Nam.
+    </p>
+
+
+</section>
+</div>
+<hr>
+
+<!-- ================= ẨM THỰC ================= -->
+<div id="main-content"> 
+<section id="amthuc">
+    <h2 class="section-title">Món ăn truyền thống ngày Tết</h2>
+    <img src="https://maisonoffice.vn/wp-content/uploads/2023/12/0-mon-an-ngay-tet.jpg" max-width="100%">
+    <p>
+        Ẩm thực ngày Tết thể hiện sự đủ đầy, sung túc và tinh thần đoàn viên.
+        Mỗi món ăn đều mang một ý nghĩa riêng gắn liền với văn hóa dân tộc.
+    </p>
+    <ul>
+        <li>Bánh chưng, bánh tét</li>
+        <li>Thịt kho tàu</li>
+        <li>Canh khổ qua</li>
+        <li>Gà luộc, giò chả</li>
+    </ul>
+<p>
+        Ẩm thực ngày Tết thể hiện ước mong về sự đủ đầy, sung túc và tinh thần đoàn viên
+        của người Việt. Bánh chưng, bánh tét tượng trưng cho trời đất và lòng biết ơn tổ tiên;
+        thịt kho tàu thể hiện mong ước cuộc sống ấm no, tròn đầy; canh khổ qua gửi gắm hy vọng
+        những khó khăn của năm cũ sẽ qua đi; còn gà luộc, giò chả tượng trưng cho sự no đủ,
+        trang trọng và sum vầy trong những ngày đầu năm mới.
+    </p>
+</section>
+</div>
+<hr>
+
+<!-- ================= BÌNH LUẬN ================= -->
+<div id="main-content">
+ <section id="binhluan"> 
+   <h2>Bình luận – Chia sẻ cảm nghĩ</h2>
+<input id="ten" placeholder="Họ tên"><br><br>
+<textarea id="nd" placeholder="Nội dung"></textarea><br><br>
+
+<select id="dg">
+  <option>Rất hay</option>
+  <option>Hay</option>
+  <option>Bình thường</option>
+</select><br><br>
+
+<button type="button" onclick="gui()">Gửi</button>
+
+<hr>
+<div id="ht"></div>
+
+<script>
+function gui(){
+  var t = ten.value, n = nd.value, d = dg.value;
+  if(t=="" || n==""){ alert("Nhập đủ!"); return; }
+  localStorage.bl = (localStorage.bl || "") +
+    "<b>"+t+"</b> ("+d+"): "+n+"<br>";
+  ht.innerHTML = localStorage.bl;
+  ten.value = nd.value = "";
+}
+ht.innerHTML = localStorage.bl || "";
+</script>
+</div>
+<hr>
+
+
+<!-- ================= FOOTER ================= -->
+<footer id="main-footer">
+    <h3>Danh sách thành viên thực hiện</h3>
+    <ul>
+        <li>04 – Vũ Thị Hồng Ánh – anhvth_2326_48480@dian.sgdbinhduong.edu.vn</li>
+        <li>09 – Văn Dung Hạnh – hanhvd_2326_486@dian.sgdbinhduong.edu.vn</li>
+        <li>11 – Nguyễn Gia Hân – hanng_2326_487@dian.sgdbinhduong.edu.vn</li>
+        <li>16 – Lê Thị Thiên Lý – lyltt_2326_494@dian.sgdbinhduong.edu.vn</li>
+        <li>36 – Phạm Thị Bảo Trâm – trampb_2326_382@dian.sgdbinhduong.edu.vn</li>
+        <li>38 – Nguyễn Thị Hải Yến – yennth_2326_517@dian.sgdbinhduong.edu.vn</li>
+    </ul>
+
+    <p>
+        Ngày cập nhật nội dung: 13/12/2025
+         <br>
+        Nguồn thông tin, hình ảnh: Sưu tầm từ Internet và tư liệu văn hóa Việt Nam
+    </p>
+
+    <p>🌸 Chúc mừng năm mới – An khang thịnh vượng 🌸</p>
+</footer>
+
+</body>
+</html>
+
